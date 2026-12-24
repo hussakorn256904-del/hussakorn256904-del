@@ -36,7 +36,7 @@
 
 ---
 
-### 📊 GitHub Stats
+<!-- ### 📊 GitHub Stats
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=hussakorn256904-del&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
@@ -50,4 +50,4 @@
   <a href="https://github.com/hussakorn256904-del" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
+</p> -->
