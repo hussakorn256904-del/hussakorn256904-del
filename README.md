@@ -7,7 +7,7 @@
 <br>
 
 ### 👨‍💻 About Me
-* 🎓 **Education:** Information Technology Student (ปวส. เทคโนโลยีสารสนเทศ)
+* 🎓 **Education:** Information Technology Student (ปวช. เทคโนโลยีสารสนเทศ)
 * 📍 **Location:** Krabi, Thailand 🇹🇭
 * 🛠️ **Focus:** Responsive Web Development & IoT Solutions
 * 💡 **Currently Learning:** Advanced Web Development & Database Architecture
